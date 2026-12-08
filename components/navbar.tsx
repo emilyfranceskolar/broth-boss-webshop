@@ -10,7 +10,7 @@ export function NavBar() {
             {/* <Link href={"/"}>
               <Soup size={24} />
             </Link> */}
-            <Link className="text-2xl uppercase " href={"/"}>
+            <Link className="text-2xl font-medium uppercase " href={"/"}>
               Broth Boss
             </Link>
           </div>

@@ -40,12 +40,12 @@ export function MobileMenu() {
             </Link>
           ))}
 
-          <div className="flex justify-between p-3">
-            <Link href={accountLink.href} onClick={() => setOpen(false)}>
+          <Link href={accountLink.href} onClick={() => setOpen(false)}>
+            <div className="flex justify-between p-3">
               {accountLink.label}
-            </Link>
-            <ArrowRight />
-          </div>
+              <ArrowRight />
+            </div>
+          </Link>
         </div>
       )}
     </div>

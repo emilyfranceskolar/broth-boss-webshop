@@ -24,7 +24,7 @@ export function MobileMenu() {
       {open && (
         <div
           id="mobile-menu"
-          className="absolute left-0 right-0 top-full z-10 px-6 flex flex-col gap-1 border-b bg-white uppercase font-semibold"
+          className="absolute left-0 right-0 top-full z-10 px-3 flex flex-col gap-1 border-b bg-white uppercase font-semibold"
         >
           {navLinks.map((link) => (
             <Link

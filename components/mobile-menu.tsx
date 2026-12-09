@@ -16,7 +16,7 @@ export function MobileMenu() {
         aria-label={open ? "Close menu" : "Open menu"}
         aria-expanded={open}
         aria-controls={"mobile-menu"}
-        className=""
+        className="p-2 rounded-md"
       >
         {open ? <XLineTop size={24} /> : <Menu size={24} />}
       </button>
@@ -24,7 +24,7 @@ export function MobileMenu() {
       {open && (
         <div
           id="mobile-menu"
-          className="absolute left-0 right-0 top-full z-10 px-3 flex flex-col gap-1 border-b bg-white uppercase font-semibold"
+          className="absolute left-0 right-0 top-full z-10 px-5 flex flex-col gap-1 border-b bg-white uppercase font-semibold"
         >
           {navLinks.map((link) => (
             <Link
@@ -39,13 +39,13 @@ export function MobileMenu() {
               </div>
             </Link>
           ))}
+
           <div className="flex justify-between p-3">
-            <Link href={accountLink.href}>{accountLink.label}</Link>
+            <Link href={accountLink.href} onClick={() => setOpen(false)}>
+              {accountLink.label}
+            </Link>
             <ArrowRight />
           </div>
-          {/* <Link href="/" className="p-3" onClick={() => setOpen(false)}>
-            Account
-          </Link> */}
         </div>
       )}
     </div>

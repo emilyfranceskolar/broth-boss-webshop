@@ -1,67 +1,44 @@
 import { ShoppingBag, UserRound } from "lucide-react";
 import Link from "next/link";
+import { MobileMenu } from "./mobile-menu";
+import { navLinks } from "./nav-links";
 
 export function NavBar() {
   return (
     <div>
-      <nav className="px-24 py-12 font-inter">
-        <ul className="flex justify-between items-center gap-6">
-          <div className="flex justify-between items-center gap-0.5">
-            {/* <Link href={"/"}>
-              <Soup size={24} />
-            </Link> */}
-            <Link className="text-2xl font-medium uppercase " href={"/"}>
-              Broth Boss
-            </Link>
-          </div>
+      <nav className="relative px-6 py-3 lg:px-18 xl:px-24 font-inter border-b ">
+        <div className="flex justify-between items-center gap-6">
+          <Link className="text-2xl font-medium uppercase min-w-9" href={"/"}>
+            BrothBoss
+          </Link>
 
-          <div className="flex gap-3  uppercase font-semibold">
-            <Link
-              className="hover:underline underline-offset-8 transition decoration-1 p-3"
-              href={"/"}
-            >
-              Products
-            </Link>
-
-            <Link
-              className="hover:underline underline-offset-8 decoration-1 p-3"
-              href={"/"}
-            >
-              About
-            </Link>
-
-            <Link
-              className="hover:underline underline-offset-8 decoration-1 p-3"
-              href={"/"}
-            >
-              FAQ
-            </Link>
-
-            <Link
-              className="hover:underline underline-offset-8 decoration-1 p-3"
-              href={"/"}
-            >
-              Learn
-            </Link>
-
-            <Link
-              className="hover:underline underline-offset-8 decoration-1 p-3"
-              href={"/"}
-            >
-              Contact
-            </Link>
+          <div className="hidden md:flex gap-3 uppercase font-semibold">
+            {navLinks.map((link) => (
+              <Link
+                key={link.label}
+                href={link.href}
+                className="hover:underline underline-offset-8 decoration-1 p-3"
+              >
+                {link.label}
+              </Link>
+            ))}
           </div>
 
           <div className="flex gap-2 justify-center items-center">
-            <Link className="hover:bg-gray-200 p-3 rounded-md" href={"/"}>
+            <Link
+              className="hidden md:block hover:bg-gray-100 p-3 rounded-md"
+              href={"/"}
+            >
               <UserRound size={24} />
             </Link>
 
-            <Link className="hover:bg-gray-200 p-3 rounded-md" href={"/"}>
+            <Link className="hover:bg-gray-100 p-3 rounded-md" href={"/"}>
               <ShoppingBag size={24} />
             </Link>
+
+            <MobileMenu />
           </div>
-        </ul>
+        </div>
       </nav>
     </div>
   );

@@ -29,14 +29,19 @@ export function NavBar() {
 
           <div className="flex gap-2 justify-center items-center">
             <Link
-              className="hidden md:block hover:bg-gray-100 p-2 rounded-md"
               href={"/"}
+              aria-label="Account"
+              className="hidden md:block hover:bg-gray-100 p-2 rounded-md"
             >
-              <UserRound size={24} />
+              <UserRound size={24} aria-hidden="true" />
             </Link>
 
-            <Link className="hover:bg-gray-100 p-2 rounded-md" href={"/"}>
-              <ShoppingBag size={24} />
+            <Link
+              href={"/"}
+              className="hover:bg-gray-100 p-2 rounded-md"
+              aria-label="Shopping Cart"
+            >
+              <ShoppingBag size={24} aria-hidden="true" />
             </Link>
 
             <MobileMenu />

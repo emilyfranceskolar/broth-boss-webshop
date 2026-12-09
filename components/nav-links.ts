@@ -6,3 +6,8 @@ export const navLinks = [
   { label: "FAQ", href: "/" },
   { label: "Contact", href: "/" },
 ];
+
+export const accountLink = {
+  label: "Account",
+  href: "/",
+};

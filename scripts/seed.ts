@@ -48,6 +48,7 @@ const products = [
 ];
 
 await connectDB();
+await Product.deleteMany({});
 await Product.insertMany(products);
 console.log("Seeded", products.length, "products");
 await mongoose.disconnect();

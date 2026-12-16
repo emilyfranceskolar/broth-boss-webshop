@@ -1,13 +1,6 @@
 import mongoose from "mongoose";
 const { Schema } = mongoose;
 
-const variantSchema = new Schema({
-  sku: { type: String, required: true },
-  sizeMl: { type: Number, required: true, enum: [500, 1000] },
-  price: { type: Number, required: true },
-  stock: { type: Number, required: true, min: 0, default: 0 },
-});
-
 const productSchema = new Schema(
   {
     name: { type: String, required: true },
@@ -19,8 +12,10 @@ const productSchema = new Schema(
     },
     ingredients: { type: String, required: true },
     allergens: { type: [String], default: [] },
+    sizeMl: { type: Number, required: true, enum: [500, 1000] },
+    price: { type: Number, required: true },
+    stock: { type: Number, required: true, min: 0, default: 0 },
     isActive: { type: Boolean, default: true },
-    variants: [variantSchema],
   },
   { timestamps: true },
 );

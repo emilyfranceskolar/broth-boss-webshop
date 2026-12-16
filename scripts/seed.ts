@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 import connectDB from "../lib/mongodb.js";
-import Product from "../models/Product.ts";
+import Product from "../models/product.ts";
 
 const products = [
   {

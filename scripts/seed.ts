@@ -4,46 +4,97 @@ import Product from "../models/product.ts";
 
 const products = [
   {
-    name: "Beef Broth",
-    slug: "beef-broth",
-    description: "Slow-simmered beef bone broth",
-    image: { url: "/images/beef-broth.jpg", alt: "A jar of beef broth" },
-    ingredients:
-      "Vatten, rödvin, nötköttsben, tomatpuré, lök, morötter, potatis, lagerblad, pepparkorn",
-    allergens: ["morötter"],
-    variants: [
-      { sku: "BEEF-500", sizeMl: 500, price: 6000, stock: 20 },
-      { sku: "BEEF-1000", sizeMl: 1000, price: 12000, stock: 20 },
-    ],
-  },
-  {
-    name: "Pork Broth",
-    slug: "pork-broth",
-    description: "Slow-simmered beef bone broth",
-    image: { url: "/images/pork-broth.jpg", alt: "A jar of pork broth" },
-    ingredients:
-      "Vatten, rödvin, grisben, tomatpuré, lök, morötter, potatis, lagerblad, pepparkorn",
-    allergens: ["morötter"],
-    variants: [
-      { sku: "PORK-500", sizeMl: 500, price: 5000, stock: 20 },
-      { sku: "PORK-1000", sizeMl: 1000, price: 10000, stock: 20 },
-    ],
-  },
-  {
-    name: "Vegetable Broth",
-    slug: "vegetable-broth",
+    name: "Beef Broth 500 ml",
+    slug: "beef-broth-500",
     description: "Slow-simmered beef bone broth",
     image: {
-      url: "/images/vegetable-broth.jpg",
-      alt: "A jar of vegetable broth",
+      url: "/images/beef-broth.jpg",
+      alt: "A picture of 500ml beef broth",
     },
     ingredients:
-      "Vatten, morötter, rotselleri, kålrot,  bay leaf, pepper corns",
+      "Water, red wine, beef bones, tomato paste, onion, carrots, potatoes, bay leaves, black peppercorns",
     allergens: ["carrots"],
-    variants: [
-      { sku: "VEG-500", sizeMl: 500, price: 5000, stock: 20 },
-      { sku: "VEG-1000", sizeMl: 1000, price: 900, stock: 20 },
-    ],
+    sizeMl: 500,
+    price: 6000,
+    stock: 20,
+  },
+  {
+    name: "Beef Broth 1 liter",
+    slug: "beef-broth-1000",
+    description: "Slow-simmered beef bone broth",
+    image: {
+      url: "/images/beef-broth2.jpg",
+      alt: "A picture with 1 liter beef broth",
+    },
+    ingredients:
+      "Water, red wine, beef bones, tomato paste, onion, carrots, potatoes, bay leaves, black peppercorns",
+    allergens: ["Carrots"],
+    sizeMl: 1000,
+    price: 12000,
+    stock: 20,
+  },
+
+  {
+    name: "Pork Broth 500 ml",
+    slug: "pork-broth-500",
+    description: "Pork bone broth, slow-cooked for 6 hours.",
+    image: {
+      url: "/images/pork-broth.jpg",
+      alt: "A picture of 500 ml pork broth",
+    },
+    ingredients:
+      "Water, red wine, pork knuckle or shank, lemon, tomato paste, onions, leeks, bay leaves, allspice berries",
+    allergens: ["Leeks"],
+    sizeMl: 500,
+    price: 5000,
+    stock: 20,
+  },
+  {
+    name: "Pork Broth 1 liter",
+    slug: "pork-broth-1000",
+    description: "Slow-simmered pork bone broth, cooked for 6 hrs.",
+    image: {
+      url: "/images/pork-broth2.jpg",
+      alt: "A picture of 1 liter pork broth",
+    },
+    ingredients:
+      "Water, red wine, pork knuckle or shank, lemon, tomato paste, onions, leeks, bay leaves, allspice berries",
+    allergens: ["Leeks"],
+    sizeMl: 1000,
+    price: 10000,
+    stock: 20,
+  },
+
+  {
+    name: "Vegetable Broth 500 ml",
+    slug: "vegetable-broth-500",
+    description:
+      "Slow-simmered vegetable broth made from fresh greens and herbs",
+    image: {
+      url: "/images/veg-broth.jpg",
+      alt: "A picture of 500ml vegetable broth",
+    },
+    ingredients:
+      "Water, white wine, carrots, celeriac, rutabaga, bay leaf, black peppercorns",
+    allergens: ["carrots, celeriac, rutabaga"],
+    sizeMl: 500,
+    price: 5000,
+    stock: 20,
+  },
+  {
+    name: "Vegetable Broth 1 liter",
+    slug: "vegetable-broth-1000",
+    description: "Slow-cooked vegetable broth with seasonal greens and herbs",
+    image: {
+      url: "/images/veg-broth2.jpg",
+      alt: "A picture of 1 liter vegetable broth",
+    },
+    ingredients:
+      "Water, white wine, carrots, celeriac, rutabaga, bay leaf, black peppercorns",
+    allergens: ["carrots, celeriac, rutabaga"],
+    sizeMl: 1000,
+    price: 9000,
+    stock: 20,
   },
 ];
 

@@ -13,10 +13,12 @@ Closes #<!-- issue number -->
 
 ## Checklist
 
+(checked if relevant for the PR)
+
 - [ ] Works on mobile, tablet and desktop
 - [ ] Works with keyboard only
 - [ ] No errors in WAVE
-- [ ] Lint and build pass
+- [ ] I ran the lint and build scripts, they've passed
 - [ ] Tested on the Vercel preview link
 
 ## Screenshots

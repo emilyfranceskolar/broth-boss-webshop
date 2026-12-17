@@ -1,4 +1,4 @@
-import { ProductCard } from "@/components/ui/product-card";
+import { ProductCard } from "@/components/product-card";
 import connectDB from "@/lib/mongodb";
 import Product from "@/models/product";
 
@@ -10,7 +10,7 @@ export default async function ProductPage() {
 
   return (
     <div className="flex flex-col items-center p-8 ">
-      <h1 className="text-4xl">BrothBoss Products</h1>
+      <h1 className="text-4xl">Our Products</h1>
 
       <div className="mx-auto grid w-full grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-4">
         {products.map((product) => (

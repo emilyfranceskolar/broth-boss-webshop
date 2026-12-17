@@ -1,11 +1,7 @@
-import { NavBar } from "@/components/navbar";
-
 export default function Home() {
   return (
-    <div>
-      <main>
-        <NavBar />
-      </main>
+    <div className="flex justify-center items-center p-8">
+      <h2>This is the main page</h2>
     </div>
   );
 }

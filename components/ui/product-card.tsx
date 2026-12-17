@@ -41,6 +41,10 @@ export function ProductCard({
         <CardDescription className="text-foreground">
           {description}
         </CardDescription>
+        <div className="flex justify-between gap-2">
+          <p className="text-lg font-medium">{stock} st</p>
+          <p className="text-lg font-medium">{price} kr</p>
+        </div>
       </CardHeader>
       <CardFooter className="flex gap-2 justify-between">
         {/* <Button

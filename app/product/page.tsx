@@ -29,20 +29,26 @@ export default async function ProductPage() {
         />
       </section>
 
-      <div className="mx-auto grid w-full auto-rows-fr grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-4 px-8">
-        {products.map((product, index) => (
-          <ProductCard
-            key={product.slug}
-            eager={index === 0}
-            name={product.name}
-            description={product.description}
-            price={product.price}
-            stock={product.stock}
-            imageUrl={product.image.url}
-            imageAlt={product.image.alt}
-          />
-        ))}
-      </div>
+      {products.length === 0 ? (
+        <p className="mt-8 text-center">
+          No products available at the moment. Check back soon!
+        </p>
+      ) : (
+        <div className="mx-auto grid w-full auto-rows-fr grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-4 px-8">
+          {products.map((product, index) => (
+            <ProductCard
+              key={product.slug}
+              eager={index === 0}
+              name={product.name}
+              description={product.description}
+              price={product.price}
+              stock={product.stock}
+              imageUrl={product.image.url}
+              imageAlt={product.image.alt}
+            />
+          ))}
+        </div>
+      )}
     </main>
   );
 }

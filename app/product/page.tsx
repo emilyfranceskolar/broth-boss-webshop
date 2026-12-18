@@ -34,7 +34,7 @@ export default async function ProductPage() {
           No products available at the moment. Check back soon!
         </p>
       ) : (
-        <div className="mx-auto grid w-full auto-rows-fr grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-4 px-6 lg:px-8">
+        <div className="mx-auto grid w-full auto-rows-fr grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-4 px-4 lg:px-8">
           {products.map((product, index) => (
             <ProductCard
               key={product.slug}

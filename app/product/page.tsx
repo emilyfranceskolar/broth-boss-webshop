@@ -24,7 +24,7 @@ export default async function ProductPage() {
           alt={"txt for pic"}
           fill
           loading="eager"
-          sizes="100vw"
+          sizes="(min-width: 768px) 100vw, 1px"
           className="hidden md:block object-cover"
         />
       </section>

@@ -39,7 +39,7 @@ export function ProductCard({
           className="object-cover"
         />
       </div>
-      <CardHeader className="flex flex-1 flex-col gap-2 ">
+      <CardHeader className="flex flex-1 flex-col gap-2">
         <CardTitle className="flex justify-between items-center">
           {name}
         </CardTitle>
@@ -52,20 +52,11 @@ export function ProductCard({
         <p className="font-medium">{price} kr</p>
       </div>
       <CardFooter className="flex gap-2 justify-between">
-        {/* <Button
-          variant="outline"
-          size="lg"
-          className={
-            "flex-1 hover:cursor-pointer hover:bg-olive-900 hover:text-zinc-100"
-          }
-        >
-          View product
-        </Button> */}
         <Button
           variant="outline"
           size="lg"
           className={
-            "flex-1 duration-400 ease-in-out hover:cursor-pointer  hover:bg-olive-900 hover:text-zinc-100"
+            "h-12 flex-1 duration-400 ease-in-out hover:cursor-pointer  hover:bg-olive-900 hover:text-zinc-100"
           }
         >
           Add to cart

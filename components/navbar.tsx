@@ -5,8 +5,8 @@ import { navLinks } from "./nav-links";
 
 export function NavBar() {
   return (
-    <div>
-      <nav className="relative px-6 py-3 lg:px-18 xl:px-24 font-inter border-b ">
+    <div className="sticky top-0 z-50 bg-white">
+      <nav className="relative px-6 py-3 lg:px-18 xl:px-24 font-inter border-b">
         <div className="flex justify-between items-center gap-6">
           <Link
             className="text-2xl font-medium uppercase min-w-9 p-2"

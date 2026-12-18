@@ -1,6 +1,7 @@
-import { ProductCard } from "@/components/ui/product-card";
+import { ProductCard } from "@/components/product-card";
 import connectDB from "@/lib/mongodb";
 import Product from "@/models/product";
+import Image from "next/image";
 
 export default async function ProductPage() {
   "use cache";
@@ -9,22 +10,45 @@ export default async function ProductPage() {
   const products = await Product.find({ isActive: true }).lean();
 
   return (
-    <div className="flex flex-col items-center p-8 ">
-      <h1 className="text-4xl">BrothBoss Products</h1>
+    <main className="flex flex-col items-center gap-4">
+      <section className="relative w-full md:h-80 lg:h-96 xl:h-112">
+        <h1
+          className="text-center text-2xl font-bold mt-4 p-4
+               md:absolute md:inset-0 md:z-10 md:flex md:items-center md:justify-center
+               md:text-8xl md:text-white"
+        >
+          Our Products
+        </h1>
+        <Image
+          src={"/images/meat-bones.jpeg"}
+          alt={"txt for pic"}
+          fill
+          loading="eager"
+          sizes="100vw"
+          className="hidden md:block object-cover"
+        />
+      </section>
 
-      <div className="mx-auto grid w-full grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-4">
-        {products.map((product) => (
-          <ProductCard
-            key={product.slug}
-            name={product.name}
-            description={product.description}
-            price={product.price}
-            stock={product.stock}
-            imageUrl={product.image.url}
-            imageAlt={product.image.alt}
-          />
-        ))}
-      </div>
-    </div>
+      {products.length === 0 ? (
+        <p className="mt-8 text-center">
+          No products available at the moment. Check back soon!
+        </p>
+      ) : (
+        <div className="mx-auto grid w-full auto-rows-fr grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-4 px-8">
+          {products.map((product, index) => (
+            <ProductCard
+              key={product.slug}
+              eager={index === 0}
+              name={product.name}
+              description={product.description}
+              price={product.price}
+              stock={product.stock}
+              imageUrl={product.image.url}
+              imageAlt={product.image.alt}
+            />
+          ))}
+        </div>
+      )}
+    </main>
   );
 }

@@ -51,12 +51,12 @@ export function ProductCard({
         <p className="font-normal">{`In stock: ${stock}`}</p>
         <p className="font-medium">{price} kr</p>
       </div>
-      <CardFooter className="flex gap-2 justify-between">
+      <CardFooter>
         <Button
           variant="outline"
           size="lg"
           className={
-            "h-12 flex-1 duration-400 ease-in-out hover:cursor-pointer  hover:bg-olive-900 hover:text-zinc-100"
+            "h-12 flex-1 flex items-center gap-2 duration-400 ease-in-out hover:cursor-pointer hover:text-white hover:bg-olive-900 active:text-zinc-100"
           }
         >
           Add to cart

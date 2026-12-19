@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import connectDB from "@/lib/mongodb";
 import Product from "@/models/product";
 import { ChevronLeft } from "lucide-react";
@@ -24,11 +23,12 @@ type Props = { params: Promise<{ slug: string }> };
 export default function SingleProductPage({ params }: Props) {
   return (
     <div className="p-8">
-      <Link href="/product">
-        <Button variant="outline" className="flex gap-2 border-0 ">
-          <ChevronLeft data-icon="inline-start" />
-          All products
-        </Button>
+      <Link
+        href="/product"
+        className="flex w-fit items-center gap-2 hover:underline"
+      >
+        <ChevronLeft data-icon="inline-start" />
+        All products
       </Link>
       <Suspense fallback={<p>Loading product...</p>}>
         <ProductDetails params={params} />
@@ -44,13 +44,14 @@ async function ProductDetails({ params }: Props) {
   if (!product) notFound();
 
   return (
-    <main className="mt-6 grid gap-8 md:grid-cols-2 md:gap-16">
+    <div className="mt-6 grid gap-8 md:grid-cols-2 md:gap-16">
       <div className="relative aspect-square overflow-hidden rounded-lg">
         <Image
           src={product.image.url}
           alt={product.image.alt}
+          loading="eager"
           fill
-          sizes="(min-width: 768px) 100vw, 50vw"
+          sizes="(max-width: 768px) 100vw, 50vw"
           className="object-cover"
         />
       </div>
@@ -60,6 +61,6 @@ async function ProductDetails({ params }: Props) {
         <p>{product.price / 100} kr</p>
         <p>In stock: {product.stock}</p>
       </div>
-    </main>
+    </div>
   );
 }

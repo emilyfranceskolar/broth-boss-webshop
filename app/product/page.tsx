@@ -10,7 +10,7 @@ export default async function ProductPage() {
   const products = await Product.find({ isActive: true }).lean();
 
   return (
-    <main className="flex flex-col items-center gap-4">
+    <div className="flex flex-col items-center gap-4">
       <section className="relative w-full md:h-80 lg:h-96 xl:h-112">
         <h1
           className="text-center text-2xl font-bold mt-6 px-4
@@ -50,6 +50,6 @@ export default async function ProductPage() {
           ))}
         </div>
       )}
-    </main>
+    </div>
   );
 }

@@ -7,8 +7,10 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import Image from "next/image";
+import Link from "next/link";
 
 interface ProductCardProps {
+  slug: string;
   name: string;
   description: string;
   price: number;
@@ -19,6 +21,7 @@ interface ProductCardProps {
 }
 
 export function ProductCard({
+  slug,
   name,
   description,
   price,
@@ -29,7 +32,10 @@ export function ProductCard({
 }: ProductCardProps) {
   return (
     <Card className="w-full pt-0 hover:bg-gray-100">
-      <div className="relative aspect-video w-full">
+      <Link
+        href={`/product/${slug}`}
+        className="relative block aspect-video w-full"
+      >
         <Image
           src={imageUrl}
           alt={imageAlt}
@@ -38,10 +44,10 @@ export function ProductCard({
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-cover"
         />
-      </div>
+      </Link>
       <CardHeader className="flex flex-1 flex-col gap-2">
         <CardTitle className="flex justify-between items-center">
-          {name}
+          <Link href={`/product${slug}`}>{name}</Link>
         </CardTitle>
         <CardDescription className="text-foreground">
           {description}
@@ -49,7 +55,7 @@ export function ProductCard({
       </CardHeader>
       <div className="flex justify-between gap-12 px-6">
         <p className="font-normal">{`In stock: ${stock}`}</p>
-        <p className="font-medium">{price} kr</p>
+        <p className="font-medium">{price / 100} kr</p>
       </div>
       <CardFooter>
         <Button

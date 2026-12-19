@@ -38,6 +38,7 @@ export default async function ProductPage() {
           {products.map((product, index) => (
             <ProductCard
               key={product.slug}
+              slug={product.slug}
               eager={index === 0}
               name={product.name}
               description={product.description}

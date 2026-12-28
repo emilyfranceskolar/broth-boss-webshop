@@ -47,7 +47,7 @@ export function ProductCard({
       </Link>
       <CardHeader className="flex flex-1 flex-col gap-2">
         <CardTitle className="flex justify-between items-center">
-          <Link href={`/product${slug}`}>{name}</Link>
+          <Link href={`/product/${slug}`}>{name}</Link>
         </CardTitle>
         <CardDescription className="text-foreground">
           {description}

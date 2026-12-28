@@ -20,7 +20,7 @@ export default async function ProductPage() {
           Our Products
         </h1>
         <Image
-          src={"/images/meat-bones.jpeg"}
+          src={"/images/hero.avif"}
           alt={"txt for pic"}
           fill
           loading="eager"

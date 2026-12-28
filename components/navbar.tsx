@@ -20,7 +20,7 @@ export function NavBar() {
               <Link
                 key={link.label}
                 href={link.href}
-                className="hover:underline underline-offset-8 decoration-1 p-2"
+                className="hover:underline underline-offset-8 decoration-2 p-2"
               >
                 {link.label}
               </Link>

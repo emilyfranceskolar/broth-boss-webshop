@@ -48,6 +48,7 @@ export const CounterButton = ({
     >
       <button
         type="button"
+        aria-label="decrease quantity"
         onClick={decrement}
         disabled={count <= min}
         className="flex h-full w-9 items-center justify-center rounded-l-md transition-colors hover:bg-accent disabled:pointer-events-none disabled:opacity-50"
@@ -69,6 +70,7 @@ export const CounterButton = ({
       </div>
       <button
         type="button"
+        aria-label="increase quantity"
         onClick={increment}
         disabled={count >= max}
         className="flex h-full w-9 items-center justify-center rounded-r-md transition-colors hover:bg-accent disabled:pointer-events-none disabled:opacity-50"

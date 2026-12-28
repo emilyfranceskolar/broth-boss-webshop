@@ -10,7 +10,7 @@ export default async function ProductPage() {
   const products = await Product.find({ isActive: true }).lean();
 
   return (
-    <main className="flex flex-col items-center gap-4">
+    <div className="flex flex-col items-center gap-4">
       <section className="relative w-full md:h-80 lg:h-96 xl:h-112">
         <h1
           className="text-center text-2xl font-bold mt-6 px-4
@@ -20,7 +20,7 @@ export default async function ProductPage() {
           Our Products
         </h1>
         <Image
-          src={"/images/meat-bones.jpeg"}
+          src={"/images/hero.avif"}
           alt={"txt for pic"}
           fill
           loading="eager"
@@ -38,6 +38,7 @@ export default async function ProductPage() {
           {products.map((product, index) => (
             <ProductCard
               key={product.slug}
+              slug={product.slug}
               eager={index === 0}
               name={product.name}
               description={product.description}
@@ -49,6 +50,6 @@ export default async function ProductPage() {
           ))}
         </div>
       )}
-    </main>
+    </div>
   );
 }

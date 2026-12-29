@@ -1,9 +1,9 @@
-import Hero from "@/components/hero";
+import LandingHero from "@/components/hero";
 
 export default function LandingPage() {
   return (
     <div className="z">
-      <Hero />
+      <LandingHero />
     </div>
   );
 }

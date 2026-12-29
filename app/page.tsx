@@ -1,7 +1,9 @@
-export default function Home() {
+import Hero from "@/components/hero";
+
+export default function LandingPage() {
   return (
-    <div className="flex justify-center items-center p-8">
-      <h2>This is the main page</h2>
+    <div className="z">
+      <Hero />
     </div>
   );
 }

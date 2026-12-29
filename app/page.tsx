@@ -1,4 +1,4 @@
-import LandingHero from "@/components/hero";
+import LandingHero from "@/components/landing-hero";
 
 export default function LandingPage() {
   return (

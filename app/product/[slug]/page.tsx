@@ -13,6 +13,7 @@ import { Suspense } from "react";
 async function getProduct(slug: string) {
   "use cache";
   await connectDB();
+  // .lean() = Mongoose only returns plain JavaScript objects
   const product = await Product.findOne({ slug, isActive: true }).lean();
 
   if (!product) return null;

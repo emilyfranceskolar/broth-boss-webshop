@@ -29,7 +29,7 @@ export async function generateStaticParams() {
 
 type Props = { params: Promise<{ slug: string }> };
 
-export default function SingleProductPage({ params }: Props) {
+export default function SlugProductPage({ params }: Props) {
   return (
     <div className="p-8 lg:px-18 xl:px-26">
       <Suspense fallback={<p>Loading product...</p>}>

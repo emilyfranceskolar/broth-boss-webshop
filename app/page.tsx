@@ -1,7 +1,17 @@
-export default function Home() {
+import LandingBenefits from "@/components/landing-benefits";
+import LandingHero from "@/components/landing-hero";
+import LandingPickUp from "@/components/landing-pick-up";
+import LandingRetailers from "@/components/landing-retailers";
+import LandingWorks from "@/components/landing-works";
+
+export default function LandingPage() {
   return (
-    <div className="flex justify-center items-center p-8">
-      <h2>This is the main page</h2>
+    <div>
+      <LandingHero />
+      <LandingBenefits />
+      <LandingWorks />
+      <LandingPickUp />
+      <LandingRetailers />
     </div>
   );
 }

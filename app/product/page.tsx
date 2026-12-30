@@ -13,7 +13,7 @@ export default async function ProductPage() {
     <div className="flex flex-col items-center gap-4">
       <section className="relative w-full md:h-80 lg:h-96 xl:h-112">
         <h1
-          className="text-center text-2xl font-bold mt-6 px-4
+          className="text-center text-2xl font-bold mt-8 px-4 md:mt-0
                md:absolute md:inset-0 md:z-10 md:flex md:items-center md:justify-center
                md:text-8xl md:text-white"
         >
@@ -24,7 +24,7 @@ export default async function ProductPage() {
           alt={"txt for pic"}
           fill
           loading="eager"
-          sizes="(min-width: 768px) 100vw, 1px"
+          sizes="(min-width: 768px) 100vw, 50vw"
           className="hidden md:block object-cover"
         />
       </section>

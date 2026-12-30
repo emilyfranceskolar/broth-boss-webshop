@@ -62,7 +62,7 @@ export function ProductCard({
           variant="outline"
           size="lg"
           className={
-            "h-12 flex-1 flex items-center gap-2 duration-400 ease-in-out hover:cursor-pointer hover:text-white hover:bg-olive-900 active:text-zinc-100 active:bg-olive-900 active:duration-0"
+            "h-12 flex-1 flex items-center gap-2 duration-200 ease-in-out hover:cursor-pointer hover:text-white hover:bg-olive-900 active:text-zinc-100 active:bg-olive-900 active:duration-0"
           }
         >
           Add to cart

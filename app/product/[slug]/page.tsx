@@ -13,6 +13,7 @@ import { Suspense } from "react";
 async function getProduct(slug: string) {
   "use cache";
   await connectDB();
+  // .lean() = Mongoose only returns plain JavaScript objects
   const product = await Product.findOne({ slug, isActive: true }).lean();
 
   if (!product) return null;
@@ -29,7 +30,7 @@ export async function generateStaticParams() {
 
 type Props = { params: Promise<{ slug: string }> };
 
-export default function SingleProductPage({ params }: Props) {
+export default function SlugProductPage({ params }: Props) {
   return (
     <div className="p-8 lg:px-18 xl:px-26">
       <Suspense fallback={<p>Loading product...</p>}>
@@ -102,7 +103,7 @@ async function ProductDetails({ params }: Props) {
             variant="outline"
             size="lg"
             className={
-              "duration-400 ease-in-out hover:cursor-pointer hover:text-white hover:bg-olive-900 active:text-zinc-100 active:bg-olive-900 active:duration-0"
+              "duration-200 ease-in-out hover:cursor-pointer hover:text-white hover:bg-olive-900 active:text-zinc-100 active:bg-olive-900 active:duration-0"
             }
           >
             Add to cart

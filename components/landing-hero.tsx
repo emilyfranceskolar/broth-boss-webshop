@@ -33,7 +33,7 @@ export default function LandingHero() {
               variant="default"
               size="lg"
               className={
-                "duration-400 ease-in-out bg-white text-black p-4 hover:cursor-pointer hover:bg-zinc-100 active:text-zinc-100 active:bg-green-900 active:duration-0"
+                "duration-400 ease-in-out bg-white text-black p-4 hover:cursor-pointer hover:bg-zinc-200 active:text-zinc-100 active:bg-green-900 active:duration-0"
               }
             >
               Learn more

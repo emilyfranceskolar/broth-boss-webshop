@@ -36,7 +36,7 @@ export default function LandingBenefits() {
           </div>
           <div className="relative h-full w-full">
             <Image
-              src={"/images/landing-page-benefits.avif"}
+              src={"/images/landing-benefits.avif"}
               alt={"pic of warm broth"}
               fill
               sizes="100vw"

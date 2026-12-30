@@ -6,7 +6,7 @@ export default function LandingHero() {
     <div className="flex flex-col items-center gap-4">
       <section className="relative w-full h-72 xl:h-112">
         <Image
-          src={"/images/landing-page-hero.avif"}
+          src={"/images/landing-hero.avif"}
           alt={"pic of warm broth"}
           fill
           loading="eager"

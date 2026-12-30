@@ -8,13 +8,13 @@ export default function LandingPickUp() {
         <h1 className="text-4xl">Pick Up in Göteborg</h1>
         <p>
           As of now, pick up available only in Gothenburg. <br />
-          Order before Thursday for the same week.
+          Order <strong>before Wednesday for same week pick-up</strong>.
         </p>
         <Button
           variant="default"
           size="lg"
           className={
-            "duration-200 ease-in-out p-4 bg-white border-2 border-green-800 text-black  hover:cursor-pointer hover:bg-zinc-200 active:bg-zinc-200 active:duration-0"
+            "duration-200 ease-in-out p-4 bg-green-800 text-white  hover:cursor-pointer hover:bg-green-900 hover:text-white active:text-zinc-100 active:bg-green-900 active:duration-0"
           }
         >
           Learn more

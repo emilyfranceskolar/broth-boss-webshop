@@ -2,7 +2,7 @@ import LandingHero from "@/components/landing-hero";
 
 export default function LandingPage() {
   return (
-    <div className="z">
+    <div className="">
       <LandingHero />
     </div>
   );

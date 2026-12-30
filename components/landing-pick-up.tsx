@@ -25,9 +25,9 @@ export default function LandingPickUp() {
         <p className="capitalize">loved by our customers</p>
 
         <div className="grid w-full grid-cols-1 gap-8 md:grid-cols-2 items-center">
-          <h1 className="text-4xl xl:text-8xl capitalize">
+          <h2 className="text-4xl xl:text-8xl capitalize">
             what customers say
-          </h1>
+          </h2>
           <LandingCarousel />
         </div>
       </section>

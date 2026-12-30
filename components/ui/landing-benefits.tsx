@@ -3,14 +3,15 @@ import Image from "next/image";
 
 export default function LandingBenefits() {
   return (
-    <div className="flex flex-col items-center justify-center gap-8">
+    <div className="flex flex-col items-center justify-center">
       <section>
-        <p className="p-12 flex-wrap">
+        <p className="p-20 flex-wrap">
           Slow-simmered bones (<strong> or no bones</strong> if you prefer),
           vegetables and herbs. A warm, nourishing cup that supports all round
           energy.
         </p>
       </section>
+
       <section className="w-full">
         <div className="grid grid-cols-1 items-start md:grid-cols-2">
           <div className="bg-green-900 text-white flex flex-col gap-8 items-start p-8">

@@ -13,10 +13,8 @@ export default function LandingHero() {
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 z-10 flex flex-col place-items-center gap-6 px-4 text-center text-white">
-          <h1 className="text-4xl font-bold md:text-8xl mt-8">
-            Delicious Broth
-          </h1>
+        <div className="absolute inset-0 z-10 flex flex-col place-items-center justify-center gap-6 px-4 text-center text-white">
+          <h1 className="text-4xl font-bold md:text-8xl">Delicious Broth</h1>
           <p className="font-bold">Made from seasonal and local produce. </p>
 
           <div className="flex justify-center w-1/2 gap-8">
@@ -24,7 +22,7 @@ export default function LandingHero() {
               variant="secondary"
               size="lg"
               className={
-                "duration-400 ease-in-out bg-green-800 text-white p-4 hover:cursor-pointer hover:bg-green-900 hover:text-white active:text-zinc-100 active:bg-green-900 active:duration-0"
+                "duration-200 ease-in-out p-4 bg-green-800 text-white  hover:cursor-pointer hover:bg-green-900 hover:text-white active:text-zinc-100 active:bg-green-900 active:duration-0"
               }
             >
               Shop Now
@@ -33,7 +31,7 @@ export default function LandingHero() {
               variant="default"
               size="lg"
               className={
-                "duration-400 ease-in-out bg-white text-black p-4 hover:cursor-pointer hover:bg-zinc-200 active:text-zinc-100 active:bg-green-900 active:duration-0"
+                "duration-200 ease-in-out p-4 bg-white text-black  hover:cursor-pointer hover:bg-zinc-200 active:bg-zinc-200 active:duration-0"
               }
             >
               Learn more

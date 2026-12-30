@@ -103,7 +103,7 @@ async function ProductDetails({ params }: Props) {
             variant="outline"
             size="lg"
             className={
-              "duration-400 ease-in-out hover:cursor-pointer hover:text-white hover:bg-olive-900 active:text-zinc-100 active:bg-olive-900 active:duration-0"
+              "duration-200 ease-in-out hover:cursor-pointer hover:text-white hover:bg-olive-900 active:text-zinc-100 active:bg-olive-900 active:duration-0"
             }
           >
             Add to cart

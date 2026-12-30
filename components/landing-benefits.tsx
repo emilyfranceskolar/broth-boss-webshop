@@ -34,12 +34,12 @@ export default function LandingBenefits() {
               Read more
             </Button>
           </div>
-          <div className="relative h-full w-full">
+          <div className="relative aspect-3/2 w-full md:aspect-auto md:h-full">
             <Image
               src={"/images/landing-benefits.avif"}
               alt={"pic of warm broth"}
               fill
-              sizes="100vw"
+              sizes="(min-width: 768px) 50vw, 100vw"
               loading="eager"
               className="object-cover"
             />

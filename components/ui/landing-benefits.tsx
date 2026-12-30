@@ -16,11 +16,13 @@ export default function LandingBenefits() {
         <div className="grid grid-cols-1 items-start md:grid-cols-2">
           <div className="bg-green-900 text-white flex flex-col gap-8 items-start p-8">
             <p className="capitalize">Why bone broth</p>
-            <h1 className="capitalize text-8xl -ml-1.5">Benefits</h1>
+            <h1 className="capitalize text-5xl md:text-7xl lg:text-8xl -ml-1.5">
+              Benefits
+            </h1>
             <p className="flex-wrap">
-              Naturally rich in protein, collagen, minerals and vitamins. Bone
-              broth supports energy, recovery and wellbeing. Nothing added that
-              you would not cook with at home.
+              Naturally rich in protein, collagen, minerals and vitamins. <br />{" "}
+              Bone broth supports energy, recovery and wellbeing. <br /> Nothing
+              added that you would not cook with at home.
             </p>
             <Button
               variant="default"

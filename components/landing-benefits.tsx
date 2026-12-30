@@ -20,9 +20,9 @@ export default function LandingBenefits() {
               Benefits
             </h1>
             <p className="flex-wrap">
-              Naturally rich in protein, collagen, minerals and vitamins. <br />{" "}
-              Bone broth supports energy, recovery and wellbeing. <br /> Nothing
-              added that you would not cook with at home.
+              Naturally rich in protein, collagen, minerals and vitamins. Bone
+              broth supports energy, recovery and wellbeing. Nothing added that
+              you would not cook with at home.
             </p>
             <Button
               variant="default"

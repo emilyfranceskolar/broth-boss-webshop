@@ -25,7 +25,7 @@ export default function LandingWorks() {
       </section>
 
       <section className="flex w-full flex-col items-start gap-4 p-8 md:p-12 lg:p-20">
-        <p className="capitalize text-sm">simple: from freezer to pot/cup</p>
+        <p className="capitalize text-sm">Simple: from freezer to pot/cup</p>
         <h1 className="capitalize text-4xl">How it works</h1>
 
         <div className="grid w-full grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -44,7 +44,7 @@ export default function LandingWorks() {
             <Badge variant="secondary" className="bg-zinc-200 size-8">
               1
             </Badge>
-            <p className="">Available for pick-up mån - lör </p>
+            <p className="">Available for pick-up Monday-Saturday </p>
           </div>
           {/* card 3 */}
           <div className="flex flex-col gap-4">

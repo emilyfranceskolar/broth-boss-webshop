@@ -1,6 +1,7 @@
+import LandingBenefits from "@/components/landing-benefits";
 import LandingHero from "@/components/landing-hero";
+import LandingPickUp from "@/components/landing-pick-up";
 import LandingWorks from "@/components/landing-works";
-import LandingBenefits from "@/components/ui/landing-benefits";
 
 export default function LandingPage() {
   return (
@@ -8,6 +9,7 @@ export default function LandingPage() {
       <LandingHero />
       <LandingBenefits />
       <LandingWorks />
+      <LandingPickUp />
     </div>
   );
 }

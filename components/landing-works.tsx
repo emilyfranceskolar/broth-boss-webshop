@@ -34,7 +34,7 @@ export default function LandingWorks() {
             <div className="relative h-64">
               <Image
                 src={"/images/landing-pick-up.avif"}
-                alt={"pic of warm broth"}
+                alt={"picture of pick-up window"}
                 fill
                 sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                 loading="eager"
@@ -51,7 +51,7 @@ export default function LandingWorks() {
             <div className="relative h-64">
               <Image
                 src={"/images/landing-frozen.avif"}
-                alt={"pic of warm broth"}
+                alt={"picture of frozen food tuper-ware"}
                 fill
                 sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                 loading="eager"
@@ -70,7 +70,7 @@ export default function LandingWorks() {
             <div className="relative h-64">
               <Image
                 src={"/images/landing-pot-on-stove.avif"}
-                alt={"pic of warm broth"}
+                alt={"picture of pot on hot stove"}
                 fill
                 sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                 loading="eager"
@@ -87,7 +87,7 @@ export default function LandingWorks() {
             <div className="relative h-64">
               <Image
                 src={"/images/landing-enjoy.avif"}
-                alt={"pic of warm broth"}
+                alt={"picture of a cup of broth"}
                 fill
                 sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                 loading="eager"

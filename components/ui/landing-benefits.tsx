@@ -14,9 +14,9 @@ export default function LandingBenefits() {
 
       <section className="w-full">
         <div className="grid grid-cols-1 items-start md:grid-cols-2">
-          <div className="bg-green-900 text-white flex flex-col gap-8 items-start p-8">
+          <div className="bg-green-900 text-white flex flex-col gap-8 items-start p-8 md:p-16 lg:p-18 xl:p-24">
             <p className="capitalize">Why bone broth</p>
-            <h1 className="capitalize text-5xl md:text-7xl lg:text-8xl -ml-1.5">
+            <h1 className="capitalize text-5xl md:text-6xl lg:text-7xl -ml-1.5">
               Benefits
             </h1>
             <p className="flex-wrap">

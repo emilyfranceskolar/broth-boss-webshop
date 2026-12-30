@@ -1,3 +1,4 @@
+import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 export default function LandingRetailers() {
@@ -39,8 +40,18 @@ export default function LandingRetailers() {
         </div>
       </section>
 
-      <section className="w-full bg-green-900 p-8 md:p-12 lg:p-20">
-        <p className="uppercase text-white font-bold ">Stay in Touch</p>
+      <section className="flex flex-col gap-6 w-full bg-green-900 justify-center items-center text- text-white p-8 md:p-12 lg:p-20">
+        <p className="uppercase text-white font-bold text-2xl">Stay in Touch</p>
+        <p>No nonsense. Reach out anytime. </p>
+        <Button
+          variant="default"
+          size="lg"
+          className={
+            "duration-200 ease-in-out p-4 bg-white text-black  hover:cursor-pointer hover:bg-zinc-200 active:bg-zinc-200 active:duration-0"
+          }
+        >
+          Contact Us
+        </Button>
       </section>
     </div>
   );

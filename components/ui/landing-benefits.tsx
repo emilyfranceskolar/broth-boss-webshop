@@ -5,7 +5,7 @@ export default function LandingBenefits() {
   return (
     <div className="flex flex-col items-center justify-center">
       <section>
-        <p className="p-20 flex-wrap">
+        <p className="p-14 md:p-18 lg:p-20 flex-wrap">
           Slow-simmered bones (<strong> or no bones</strong> if you prefer),
           vegetables and herbs. A warm, nourishing cup that supports all round
           energy.
